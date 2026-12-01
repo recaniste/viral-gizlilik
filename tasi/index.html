@@ -1,6 +1,0 @@
-<!doctype html><meta charset="utf-8"><title>tasi</title><p id="d">...</p><script>
-const ad=['kart-1920x1080','sayfa-1080x1920'].flatMap(k=>['tr','en','de','es','pt'].map(l=>k+'-'+l+'.jpg'));
-(async()=>{const out={};for(const a of ad){out[a]=await (await fetch(a)).arrayBuffer();}
-document.getElementById('d').textContent='hazir '+Object.keys(out).length;
-if(window.opener){window.opener.postMessage({tasi:out},'https://appstoreconnect.apple.com');}})();
-</script>
